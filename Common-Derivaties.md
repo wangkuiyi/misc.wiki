@@ -12,5 +12,4 @@ According to the definition of the derivative
 
 According to the [Binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem), we have
 
-
-
+<a href="https://www.codecogs.com/eqnedit.php?latex=(x&plus;h)^a&space;=&space;\sum_{k=0}^a&space;C_a^k&space;x^{a-k}&space;h^k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?(x&plus;h)^a&space;=&space;\sum_{k=0}^a&space;C_a^k&space;x^{a-k}&space;h^k" title="(x+h)^a = \sum_{k=0}^a C_a^k x^{a-k} h^k" /></a>
