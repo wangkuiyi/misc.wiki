@@ -4,7 +4,7 @@ This [PDF file](http://tutorial.math.lamar.edu/pdf/Common_Derivatives_Integrals.
 
 Let us begin by verifying the derivative of the power function:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d}{dx}&space;x^a&space;=&space;ax^{a-1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d}{dx}&space;x^a&space;=&space;ax^{a-1}" title="\frac{d}{dx} x^a = ax^{a-1}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d}{dx}&space;x^a&space;=&space;nx^{n-1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d}{dx}&space;x^n&space;=&space;nx^{n-1}" title="\frac{d}{dx} x^n = ax^{n-1}" /></a>
 
 According to the definition of the derivative
 
