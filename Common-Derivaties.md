@@ -10,4 +10,7 @@ According to the definition of the derivative
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d}{dx}&space;x^a&space;=&space;\lim_{h\to&space;0}&space;\frac{x^{a&plus;h}&space;-&space;x^a}{h}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d}{dx}&space;x^a&space;=&space;\lim_{h\to&space;0}&space;\frac{x^{a&plus;h}&space;-&space;x^a}{h}" title="\frac{d}{dx} x^a = \lim_{h\to 0} \frac{x^{a+h} - x^a}{h}" /></a>
 
+According to the [Binomial theorem](https://en.wikipedia.org/wiki/Binomial_theorem), we have
+
+
 
