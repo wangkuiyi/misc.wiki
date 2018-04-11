@@ -17,5 +17,5 @@
 - a server, built by `builder.BuildAndStart`.
 - `server->Wait()` runs the server.
 
-## `greeter_async_client.cc`
+### `greeter_async_client.cc`
 
